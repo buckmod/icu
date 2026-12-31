@@ -1,0 +1,12 @@
+cxx_test(
+    name = "graphemes",
+    srcs = ["graphemes.cc"],
+    env = {"GRAPHEME_TEST": "$(location //:source[breaks])"},
+    deps = ["//:uc"],
+)
+
+cxx_test(
+    name = "smoke",
+    srcs = ["consumer.cc"],
+    deps = ["//:i18n"],
+)
