@@ -77,6 +77,7 @@ cxx_library(
     exported_headers = {"unicode": ":source[i18n_api]"},
     deps = [":common_headers", ":i18n_headers"],
     exported_deps = [":uc"],
+    linker_flags = ["-Wl,-rpath,$ORIGIN"],
     soname = "libicui18n.so.79",
     visibility = ["PUBLIC"],
 )

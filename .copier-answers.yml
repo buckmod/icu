@@ -7,4 +7,4 @@ public_header: source/common/unicode/utypes.h
 sha256: 06fa63ecb521048f8082f12ad988f6b678d90cbd88aafce24cbc94902b191d99
 strip_prefix: icu
 url: https://github.com/unicode-org/icu/releases/download/release-79.1/icu4c-79.1-sources.tgz
-version: 79.1.0.1
+version: 79.1.0.2
